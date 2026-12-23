@@ -358,43 +358,43 @@ Ustanovenie § 12 vymedzuje najnižší, prvý stupeň ochrany ako základný, p
 
 ### § 13
 
-> Druhý stupeň ochrany
+> **Druhý stupeň ochrany**
 >
 > (1) Na území, na ktorom platí druhý stupeň ochrany, je zakázané
 >
-> a) jazdiť alebo stáť s motorovým vozidlom<sup>44)</sup> na pozemkoch za hranicami zastavaného územia obce mimo diaľnice, cesty, miestnej cesty, účelovej cesty,<sup>45)</sup> existujúcej prístupovej poľnej cesty, parkoviska, čerpacej stanice, garáže alebo továrenského, staničného alebo letiskového priestoru,
+> a) jazdiť alebo stáť s motorovým vozidlom44) na pozemkoch za hranicami zastavaného územia obce mimo diaľnice, cesty, miestnej cesty, účelovej cesty,45) existujúcej prístupovej poľnej cesty, parkoviska, čerpacej stanice, garáže alebo továrenského, staničného alebo letiskového priestoru,
 >
-> b) použitie veľkoplošnej formy holorubného spôsobu hospodárenia v lesoch.<sup>45aa)</sup>
+> b) použitie veľkoplošnej formy holorubného spôsobu hospodárenia v lesoch.45aa)
 >
 > (2) Na území, na ktorom platí druhý stupeň ochrany, sa vyžaduje súhlas orgánu ochrany prírody na
 >
-> a) umiestnenie výsadby drevín a ich druhové zloženie za hranicami zastavaného územia obce mimo ovocného sadu, vinice, chmeľnice a záhrady,<sup>45a)</sup>
+> a) umiestnenie výsadby drevín a ich druhové zloženie za hranicami zastavaného územia obce mimo ovocného sadu, vinice, chmeľnice a záhrady,45a)
 >
-> b) likvidáciu existujúcich trvalých trávnych porastov, ak nejde o činnosť povolenú podľa Stavebného zákona,<sup>46)</sup>
+> b) likvidáciu existujúcich trvalých trávnych porastov, ak nejde o činnosť povolenú podľa Stavebného zákona,46)
 >
-> c) výstavbu lesných ciest a zvážnic, rekonštrukciu lesných ciest a zvážnic, ktorou sa menia ich technické parametre alebo účel využitia, a budovanie protipožiarnych rozčleňovacích pásov,<sup>47a)</sup>
+> c) výstavbu lesných ciest a zvážnic, rekonštrukciu lesných ciest a zvážnic, ktorou sa menia ich technické parametre alebo účel využitia, a budovanie protipožiarnych rozčleňovacích pásov,47a)
 >
 > d) oplotenie pozemku za hranicami zastavaného územia obce okrem oplotenia lesnej škôlky, ovocného sadu a vinice,
 >
-> e) pasenie, napájanie, preháňanie a nocovanie hospodárskych zvierat<sup>48)</sup> na voľných ležoviskách, ako aj ich ustajnenie mimo stavieb alebo zariadení pri veľkosti stáda nad tridsať dobytčích jednotiek,<sup>49)</sup> umiestnenie košiara, stavby a iného zariadenia na ich ochranu,
+> e) umiestnenie košiara, stavby a iného zariadenia na ochranu hospodárskych zvierat48) za hranicami zastavaného územia obce,
 >
-> f) vykonávanie technických geologických prác,<sup>50)</sup> banskej činnosti a činnosti vykonávanej banským spôsobom,
+> f) vykonávanie technických geologických prác,50) banskej činnosti a činnosti vykonávanej banským spôsobom,
 >
-> g) umiestnenie informačnej konštrukcie<sup>51)</sup> za hranicami zastavaného územia obce, ak nie je povolená podľa Stavebného zákona,<sup>46)</sup>
+> g) umiestnenie informačnej konštrukcie51) za hranicami zastavaného územia obce, ak nie je povolená podľa Stavebného zákona,46)
 >
 > h) aplikáciu chemických látok a hnojív, najmä pesticídov, toxických látok, priemyselných hnojív, digestátov a silážnych štiav pri poľnohospodárskej, lesohospodárskej a inej činnosti na súvislej ploche väčšej ako 2 ha,
 >
 > i) budovanie a vyznačenie turistického chodníka, náučného chodníka, bežeckej trasy, lyžiarskej trasy, cyklotrasy alebo mototrasy,
 >
-> j) vykonávanie prípravy alebo výcviku ozbrojenými zbormi, ozbrojenými silami, Hasičským a záchranným zborom alebo zložkami integrovaného záchranného systému<sup>52)</sup> za hranicami zastavaného územia obce,
+> j) vykonávanie prípravy alebo výcviku ozbrojenými zbormi, ozbrojenými silami, Hasičským a záchranným zborom alebo zložkami integrovaného záchranného systému52) za hranicami zastavaného územia obce,
 >
-> k) organizovanie verejných telovýchovných, športových a turistických podujatí,<sup>53)</sup> ako aj iných verejnosti prístupných spoločenských podujatí za hranicami zastavaného územia obce alebo mimo športových a rekreačných areálov na to určených,
+> k) organizovanie verejných telovýchovných, športových a turistických podujatí,53) ako aj iných verejnosti prístupných spoločenských podujatí za hranicami zastavaného územia obce alebo mimo uzavretých stavieb54) a športových a rekreačných areálov na to určených,
 >
 > l) umiestnenie prenosného zariadenia, ako je predajný stánok, prístrešok, konštrukcia alebo zariadenie na slávnostnú výzdobu a osvetlenie budov, scénickej stavby pre film alebo televíziu za hranicami zastavaného územia obce,
 >
 > m) umiestnenie zariadenia na vodnom toku alebo na inej vodnej ploche neslúžiaceho plavbe alebo správe vodného toku alebo vodného diela,
 >
-> n) použitie zariadenia spôsobujúceho svetelné a hlukové efekty, najmä ohňostroj, laserové zariadenie, reprodukovanú hudbu mimo uzavretých stavieb,<sup>54)</sup>
+> n) použitie zariadenia spôsobujúceho svetelné a hlukové efekty, najmä ohňostroj, laserové zariadenie, reprodukovanú hudbu mimo uzavretých stavieb,
 >
 > o) vypúšťanie vodnej nádrže alebo rybníka,
 >
@@ -406,27 +406,33 @@ Ustanovenie § 12 vymedzuje najnižší, prvý stupeň ochrany ako základný, p
 >
 > b) na miesta, ktoré okresný úrad v sídle kraja vyhradí návštevným poriadkom národného parku a jeho ochranného pásma (§ 20) alebo uverejnením zoznamu týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce,
 >
-> c) ak jeho vjazd alebo státie vyplývajú alebo boli povolené podľa osobitného predpisu,<sup>56)</sup>
+> c) ak jeho vjazd alebo státie vyplývajú alebo boli povolené podľa osobitného predpisu,56)
 >
-> d) slúžiaceho na vykonávanie výskumu, ktorý je vykonávaný na základe požiadavky uplatnenej v záväznom stanovisku orgánu ochrany prírody [§ 9 ods. 1 písm. w)] v konaní podľa osobitného predpisu<sup>56aa)</sup> v rozsahu, spôsobom a za podmienok uvedených v tomto stanovisku,
+> d) slúžiaceho na vykonávanie výskumu, ktorý je vykonávaný na základe požiadavky uplatnenej v záväznom stanovisku orgánu ochrany prírody [§ 9 ods. 1 písm. w)] v konaní podľa osobitného predpisu56aa) v rozsahu, spôsobom a za podmienok uvedených v tomto stanovisku,
 >
 > e) zamestnancov orgánu ochrany prírody, ktorí majú v pôsobnosti ochranu prírody a krajiny,
 >
-> f) na miestach, ktoré okresný úrad v sídle kraja uverejní v zozname týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce pri vykonávaní činností osobami s odbornou spôsobilosťou podľa osobitného predpisu.<sup>56ab)</sup>
+> f) na miestach, ktoré okresný úrad v sídle kraja uverejní v zozname týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce pri vykonávaní činností osobami s odbornou spôsobilosťou podľa osobitného predpisu.56ab)
 >
 > (4) Súhlas podľa odseku 2 písm. e), k) a n) sa nevyžaduje na miestach vyhradených orgánom ochrany prírody spôsobom uvedeným v odseku 3 písm. b).
 >
 > (5) Podrobnosti o vydávaní súhlasu podľa odseku 2 písm. j) sa v záujme riadneho a plynulého zabezpečenia prípravy a výcviku ozbrojenými zbormi, ozbrojenými silami a Hasičským a záchranným zborom upravia v dohodách o spolupráci medzi ministerstvom, Ministerstvom vnútra Slovenskej republiky a ministerstvom obrany.
 >
-> (6) Na území, na ktorom platí druhý stupeň ochrany, sa môže asanačná ťažba,<sup>56a)</sup> pri ktorej hrozí negatívne ovplyvnenie predmetu ochrany územia, vykonať len v určenom rozsahu a za určených podmienok, ak tak rozhodol orgán ochrany prírody. Orgán ochrany prírody rozhodne o obmedzení vykonania asanačnej ťažby alebo určení podmienok jej vykonania v poraste, v ktorom sa asanačná ťažba plánuje vykonať alebo v ktorom sa jej vykonanie predpokladá, ak si to vyžaduje predmet ochrany dotknutého chráneného územia alebo jeho ochranného pásma.
+> (6) Na území, na ktorom platí druhý stupeň ochrany, sa môže asanačná ťažba,56a) pri ktorej hrozí negatívne ovplyvnenie predmetu ochrany územia, vykonať len v určenom rozsahu a za určených podmienok, ak tak rozhodol orgán ochrany prírody. Orgán ochrany prírody rozhodne o obmedzení vykonania asanačnej ťažby alebo určení podmienok jej vykonania v poraste, v ktorom sa asanačná ťažba plánuje vykonať alebo v ktorom sa jej vykonanie predpokladá, ak si to vyžaduje predmet ochrany dotknutého chráneného územia alebo jeho ochranného pásma.
 >
-> (7) Orgán ochrany prírody oznámi začatie konania o obmedzení alebo určení podmienok vykonania asanačnej ťažby na základe podnetu organizácie ochrany prírody. Ak asanačná ťažba bola ohlásená podľa osobitného predpisu,<sup>56b)</sup> oznámi začatie konania najneskôr do 10 dní od jej ohlásenia. Orgán ochrany prírody súčasne s oznámením o začatí konania vydá predbežné opatrenie, ktorým asanačnú ťažbu obmedzí alebo určí podmienky jej vykonania; predbežné opatrenie stráca účinnosť dňom, keď rozhodnutie vo veci nadobudlo právoplatnosť.
+> (7) Orgán ochrany prírody oznámi začatie konania o obmedzení alebo určení podmienok vykonania asanačnej ťažby na základe podnetu organizácie ochrany prírody. Ak asanačná ťažba bola ohlásená podľa osobitného predpisu,56b) oznámi začatie konania najneskôr do 10 dní od jej ohlásenia. Orgán ochrany prírody súčasne s oznámením o začatí konania vydá predbežné opatrenie, ktorým asanačnú ťažbu obmedzí alebo určí podmienky jej vykonania; predbežné opatrenie stráca účinnosť dňom, keď rozhodnutie vo veci nadobudlo právoplatnosť.
 
-Ustanovenie § 13 prináša prvý stupeň zvýšenej ochrany presahujúci rámec všeobecnej ochrany a jeho štruktúra (zákazy v odseku 1, súhlasové povinnosti v odseku 2, výnimky v odseku 3, ďalšie modifikácie v odsekoch 4 až 7) je vzorom pre celú stupňovú škálu — rovnaká trojdielna architektúra (absolútne zákazy, relatívne obmedzenia podmienené súhlasom, výnimky zo zákazov) sa opakuje aj v § 14 až § 16 s narastajúcou prísnosťou. Odsek 1 zavádza dva absolútne zákazy platné bez možnosti udelenia súhlasu — zákaz jazdy a státia motorovým vozidlom mimo vymenovaných komunikácií a spevnených plôch za hranicami zastavaného územia obce (písmeno a)), ktorý chráni územie pred priamym mechanickým poškodzovaním a rušením, a zákaz veľkoplošného holorubného hospodárenia v lesoch (písmeno b)), ktorý smeruje k zachovaniu prírode blízkej štruktúry lesných porastov. Odsek 2 obsahuje rozsiahly katalóg šestnástich kategórií činností podmienených súhlasom orgánu ochrany prírody — od výsadby drevín, likvidácie trávnych porastov, lesnej infraštruktúry, cez oplotenie, pasenie hospodárskych zvierat, geologické a banské činnosti, informačné konštrukcie, aplikáciu chemických látok na väčších plochách, budovanie turistických a športových trás, vojenský výcvik, verejné podujatia, dočasné stavby, zariadenia na vodných tokoch, svetelné a hlukové efekty, vypúšťanie vodných nádrží, až po vypaľovanie vegetácie — tento katalóg reprezentuje typický okruh činností s potenciálom narušiť krajinný ráz alebo ekologickú funkciu územia druhého stupňa ochrany, ktoré však na rozdiel od odseku 1 nie sú vylúčené úplne, ale podliehajú individuálnemu posúdeniu. Odsek 3 vymedzuje výnimky zo zákazu vjazdu motorových vozidiel — pre obhospodarovanie pozemku, správu vodných tokov, vyhradené miesta určené okresným úradom v sídle kraja (typicky návštevným poriadkom národného parku), povolený vjazd podľa osobitných predpisov, výskumnú činnosť na základe záväzného stanoviska, zamestnancov orgánu ochrany prírody vykonávajúcich dozor, a osoby s odbornou spôsobilosťou vykonávajúce činnosti na vyhradených miestach — tieto výnimky vyvažujú plošný zákaz s legitímnymi potrebami hospodárenia, výskumu, turistiky a výkonu verejnej správy. Odseky 6 a 7 upravujú osobitný procesný režim pre asanačnú (sanitárnu) ťažbu dreva — teda ťažbu reagujúcu na kalamitné poškodenie lesa (napríklad podkôrnym hmyzom, vetrom), pri ktorej hrozí negatívny vplyv na predmet ochrany; orgán ochrany prírody môže jej rozsah obmedziť alebo určiť podmienky, pričom konanie sa začína na podnet organizácie ochrany prírody s krátkou desaťdňovou lehotou od ohlásenia ťažby a s možnosťou vydania predbežného opatrenia, čo reflektuje časovú naliehavosť riešenia lesných kalamít pri súčasnom zachovaní ochranných záujmov.
+Ustanovenie § 13 prináša prvý stupeň zvýšenej ochrany presahujúci rámec všeobecnej ochrany a jeho štruktúra (zákazy v odseku 1, súhlasové povinnosti v odseku 2, výnimky v odseku 3, ďalšie modifikácie v odsekoch 4 až 7) je vzorom pre celú stupňovú škálu — rovnaká trojdielna architektúra (absolútne zákazy, relatívne obmedzenia podmienené súhlasom, výnimky zo zákazov) sa opakuje aj v § 14 až § 16 s narastajúcou prísnosťou. Odsek 1 zavádza dva absolútne zákazy platné bez možnosti udelenia súhlasu — zákaz jazdy a státia motorovým vozidlom mimo vymenovaných komunikácií a spevnených plôch za hranicami zastavaného územia obce (písmeno a)), ktorý chráni územie pred priamym mechanickým poškodzovaním a rušením, a zákaz veľkoplošného holorubného hospodárenia v lesoch (písmeno b)), ktorý smeruje k zachovaniu prírode blízkej štruktúry lesných porastov.
+
+Odsek 2 obsahuje rozsiahly katalóg šestnástich kategórií činností podmienených súhlasom orgánu ochrany prírody — od výsadby drevín, likvidácie trávnych porastov, lesnej infraštruktúry, cez oplotenie, umiestňovanie košiarov a zariadení na ochranu hospodárskych zvierat, geologické a banské činnosti, informačné konštrukcie, aplikáciu chemických látok na väčších plochách, budovanie turistických a športových trás, vojenský výcvik, verejné podujatia, prenosné zariadenia, zariadenia na vodných tokoch, svetelné a hlukové efekty, vypúšťanie vodných nádrží, až po vypaľovanie vegetácie. Tento katalóg reprezentuje typický okruh činností s potenciálom narušiť krajinný ráz alebo ekologickú funkciu územia druhého stupňa ochrany, ktoré však na rozdiel od odseku 1 nie sú vylúčené úplne, ale podliehajú individuálnemu posúdeniu.
+
+Zákonom č. 270/2026 Z. z. sa s účinnosťou od 10. 11. 2026 zmenilo písmeno e). Súhlasu už nepodlieha pasenie, napájanie, preháňanie a nocovanie hospodárskych zvierat na voľných ležoviskách ani ich ustajnenie mimo stavieb pri stáde nad 30 dobytčích jednotiek — táto činnosť sa presunula do tretieho stupňa ochrany [§ 14 ods. 2 písm. j)] a v území s druhým stupňom ochrany sa na ňu súhlas nevyžaduje. Súhlasom zostáva podmienené len umiestnenie košiara, stavby a iného zariadenia na ochranu hospodárskych zvierat, a to výslovne len za hranicami zastavaného územia obce. Novela upravila aj písmeno k): verejné telovýchovné, športové, turistické a iné verejnosti prístupné podujatia vyžadujú súhlas, ak sa konajú za hranicami zastavaného územia obce alebo mimo uzavretých stavieb a športových a rekreačných areálov na to určených. Podujatie v uzavretej stavbe v zastavanom území obce tak súhlas nevyžaduje; podujatie za hranicami zastavaného územia obce ho naďalej vyžaduje bez ohľadu na to, či sa koná v stavbe. Príklad: obec usporiada koncert v kultúrnom dome v intraviláne — súhlas sa nevyžaduje; ten istý koncert na lúke za obcou súhlas vyžaduje, pokiaľ nejde o miesto vyhradené podľa odseku 4.
+
+Odsek 3 vymedzuje výnimky zo zákazu vjazdu motorových vozidiel — pre obhospodarovanie pozemku, správu vodných tokov, vyhradené miesta určené okresným úradom v sídle kraja (typicky návštevným poriadkom národného parku), povolený vjazd podľa osobitných predpisov, výskumnú činnosť na základe záväzného stanoviska, zamestnancov orgánu ochrany prírody a osoby s odbornou spôsobilosťou vykonávajúce činnosti na zverejnených miestach — tieto výnimky vyvažujú plošný zákaz s legitímnymi potrebami hospodárenia, výskumu, turistiky a výkonu verejnej správy. Odsek 4 oslobodzuje od súhlasu podľa odseku 2 písm. e), k) a n) miesta vyhradené spôsobom podľa odseku 3 písm. b) a odsek 5 odkazuje podrobnosti súhlasu na prípravu a výcvik ozbrojených zborov na medzirezortné dohody. Odseky 6 a 7 upravujú osobitný procesný režim pre asanačnú ťažbu dreva — teda ťažbu reagujúcu na kalamitné poškodenie lesa (napríklad podkôrnym hmyzom, vetrom), pri ktorej hrozí negatívny vplyv na predmet ochrany; orgán ochrany prírody môže jej rozsah obmedziť alebo určiť podmienky, pričom konanie sa začína na podnet organizácie ochrany prírody s krátkou desaťdňovou lehotou od ohlásenia ťažby a s povinným vydaním predbežného opatrenia, čo reflektuje časovú naliehavosť riešenia lesných kalamít pri súčasnom zachovaní ochranných záujmov.
 
 ### § 14
 
-> Tretí stupeň ochrany
+> **Tretí stupeň ochrany**
 >
 > (1) Na území, na ktorom platí tretí stupeň ochrany, je zakázané
 >
@@ -438,13 +444,13 @@ Ustanovenie § 13 prináša prvý stupeň zvýšenej ochrany presahujúci rámec
 >
 > d) táboriť, stanovať, bivakovať, jazdiť na koni, zakladať oheň mimo uzavretých stavieb, lyžovať, vykonávať horolezecký alebo skalolezecký výstup, skialpinizmus alebo iné športové aktivity za hranicami zastavaného územia obce,
 >
-> e) organizovať verejné telovýchovné, športové a turistické podujatie, ako aj iné verejnosti prístupné spoločenské podujatie,
+> e) organizovať verejné telovýchovné, športové a turistické podujatie, ako aj iné verejnosti prístupné spoločenské podujatie mimo uzavretých stavieb v zastavanom území obce,
 >
 > f) použiť zariadenie spôsobujúce svetelné a hlukové efekty, najmä ohňostroj, laserové zariadenie, reprodukovanú hudbu mimo uzavretých stavieb,
 >
 > g) vysádzať alebo pestovať nepôvodné druhy rastlín alebo vypúšťať alebo chovať v zajatí nepôvodné druhy živočíchov mimo uzavretých stavieb,
 >
-> h) zbierať rastliny vrátane ich plodov,
+> h) zbierať huby alebo rastliny vrátane ich plodov s výnimkou vlastníkov, správcov a nájomcov dotknutých pozemkov,
 >
 > i) organizovať spoločné poľovačky,
 >
@@ -452,27 +458,29 @@ Ustanovenie § 13 prináša prvý stupeň zvýšenej ochrany presahujúci rámec
 >
 > k) rozorávať alebo inak odstraňovať existujúce trvalé trávne porasty,
 >
-> l) používať iné spôsoby hospodárenia v lesoch ako prírode blízke hospodárenie.<sup>56c)</sup>
+> l) používať iné spôsoby hospodárenia v lesoch ako prírode blízke hospodárenie.56c)
 >
 > (2) Na území, na ktorom platí tretí stupeň ochrany, sa vyžaduje súhlas orgánu ochrany prírody na
 >
 > a) vykonávanie činností uvedených v § 13 ods. 2 písm. a), c) až e), i), j), l), m), o) a p),
 >
-> b) umiestnenie informačnej konštrukcie,<sup>51)</sup> ako aj akéhokoľvek iného reklamného alebo propagačného pútača, alebo tabule,
+> b) umiestnenie informačnej konštrukcie,51) ako aj akéhokoľvek iného reklamného alebo propagačného pútača, alebo tabule,
 >
 > c) aplikáciu chemických látok a hnojív, najmä pesticídov, herbicídov, toxických látok, priemyselných hnojív, digestátov a silážnych štiav pri poľnohospodárskej, lesohospodárskej a inej činnosti,
 >
-> d) let lietadlom alebo lietajúcim športovým zariadením, najmä klzákom,<sup>57)</sup> ktorých výška letu je menšia ako 300 m nad najvyššou prekážkou v okruhu 600 m od lietadla alebo lietajúceho športového zariadenia,
+> d) let lietadlom alebo lietajúcim športovým zariadením, najmä klzákom,57) ktorých výška letu je menšia ako 300 m nad najvyššou prekážkou v okruhu 600 m od lietadla alebo lietajúceho športového zariadenia,
 >
 > e) osvetlenie bežeckej trate, lyžiarskej trate a športového areálu mimo uzavretých stavieb,
 >
 > f) vykonávanie technických geologických prác,
 >
-> g) umiestnenie stavby, pre ktorú sa nevyžaduje rozhodnutie o stavebnom zámere,<sup>57a)</sup>
+> g) umiestnenie stavby, pre ktorú sa nevyžaduje rozhodnutie o stavebnom zámere,57a)
 >
-> h) vykonávanie terénnych úprav, najmä výkopov a násypov, ktorými dochádza k narušeniu pôdneho krytu alebo materskej horniny, ak sa na ich vykonanie nevyžaduje rozhodnutie o stavebnom zámere,<sup>57a)</sup>
+> h) vykonávanie terénnych úprav, najmä výkopov a násypov, ktorými dochádza k narušeniu pôdneho krytu alebo materskej horniny, ak sa na ich vykonanie nevyžaduje rozhodnutie o stavebnom zámere,57a)
 >
-> i) vnadenie alebo prikrmovanie zveri okrem prikrmovania senom, letninou a trávnou alebo ďatelinotrávnou silážou.
+> i) vnadenie alebo prikrmovanie zveri okrem prikrmovania senom, letninou a trávnou alebo ďatelinotrávnou silážou,
+>
+> j) pasenie, napájanie, preháňanie alebo nocovanie hospodárskych zvierat na voľných ležoviskách, ako aj ich ustajnenie mimo stavieb alebo zariadení pri veľkosti stáda nad 30 dobytčích jednotiek.49)
 >
 > (3) Zákaz podľa odseku 1 písm. c) neplatí na pohyb
 >
@@ -480,39 +488,45 @@ Ustanovenie § 13 prináša prvý stupeň zvýšenej ochrany presahujúci rámec
 >
 > b) na miestach, ktoré okresný úrad v sídle kraja vyhradí návštevným poriadkom národného parku a jeho ochranného pásma (§ 20) alebo uverejnením zoznamu týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce; tieto miesta môžu zahŕňať aj celé chránené územie a jeho ochranné pásmo,
 >
-> c) v súvislosti s výskumom, ktorý je vykonávaný na základe požiadavky uplatnenej v záväznom stanovisku orgánu ochrany prírody [§ 9 ods. 1 písm. w)] v konaní podľa osobitného predpisu<sup>56aa)</sup> v rozsahu, spôsobom a za podmienok uvedených v tomto stanovisku,
+> c) v súvislosti s výskumom, ktorý je vykonávaný na základe požiadavky uplatnenej v záväznom stanovisku orgánu ochrany prírody [§ 9 ods. 1 písm. w)] v konaní podľa osobitného predpisu56aa) v rozsahu, spôsobom a za podmienok uvedených v tomto stanovisku,
 >
 > d) zamestnancov orgánu ochrany prírody, ktorí majú v pôsobnosti ochranu prírody a krajiny,
 >
-> e) na miestach, ktoré okresný úrad v sídle kraja uverejní v zozname týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce pri vykonávaní činností osobami s odbornou spôsobilosťou podľa osobitných predpisov.<sup>57b)</sup>
+> e) na miestach, ktoré okresný úrad v sídle kraja uverejní v zozname týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce pri vykonávaní činností osobami s odbornou spôsobilosťou podľa osobitných predpisov.57b)
 >
 > (4) Súhlas podľa odseku 2 písm. h) sa nevyžaduje na terénne úpravy nevyhnutné pre zabezpečenie prírode blízkeho hospodárenia, ktoré sa vykonajú na základe písomnej dohody s organizáciou ochrany prírody.
 >
 > (5) Zákaz podľa odseku 1 písm. d) až h) neplatí na miestach vyhradených spôsobom uvedeným v odseku 3 písm. b). Zákaz podľa odseku 1 písm. h) neplatí na vlastníka, správcu a nájomcu pozemku, na ktorý sa vzťahuje tento zákaz. Zákaz zakladania ohňa mimo uzavretých stavieb neplatí, ak ide o činnosť súvisiacu so zabezpečením zdravotného stavu lesného porastu.
 >
-> (6) Na území, na ktorom platí tretí stupeň ochrany, sa môže asanačná ťažba,<sup>56a)</sup> pri ktorej hrozí negatívne ovplyvnenie predmetu ochrany územia, vykonať len v určenom rozsahu a za určených podmienok, ak tak rozhodol orgán ochrany prírody. Orgán ochrany prírody rozhodne o obmedzení alebo v prípade nevyhnutnosti zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania v poraste, v ktorom sa asanačná ťažba plánuje vykonať alebo v ktorom sa jej vykonanie predpokladá, ak si to vyžaduje predmet ochrany dotknutého chráneného územia alebo jeho ochranného pásma.
+> (6) Na území, na ktorom platí tretí stupeň ochrany, sa môže asanačná ťažba,56a) pri ktorej hrozí negatívne ovplyvnenie predmetu ochrany územia, vykonať len v určenom rozsahu a za určených podmienok, ak tak rozhodol orgán ochrany prírody. Orgán ochrany prírody rozhodne o obmedzení alebo v prípade nevyhnutnosti zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania v poraste, v ktorom sa asanačná ťažba plánuje vykonať alebo v ktorom sa jej vykonanie predpokladá, ak si to vyžaduje predmet ochrany dotknutého chráneného územia alebo jeho ochranného pásma.
 >
-> (7) Orgán ochrany prírody oznámi začatie konania o obmedzení alebo zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania na základe podnetu organizácie ochrany prírody. Ak asanačná ťažba bola ohlásená podľa osobitného predpisu,<sup>56b)</sup> oznámi začatie konania najneskôr do 10 dní od jej ohlásenia. Orgán ochrany prírody súčasne s oznámením o začatí konania vydá predbežné opatrenie, ktorým asanačnú ťažbu obmedzí, v prípade nevyhnutnosti zakáže alebo určí podmienky jej vykonania; predbežné opatrenie stráca účinnosť dňom, keď rozhodnutie vo veci nadobudlo právoplatnosť.
+> (7) Orgán ochrany prírody oznámi začatie konania o obmedzení alebo zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania na základe podnetu organizácie ochrany prírody. Ak asanačná ťažba bola ohlásená podľa osobitného predpisu,56b) oznámi začatie konania najneskôr do 10 dní od jej ohlásenia. Orgán ochrany prírody súčasne s oznámením o začatí konania vydá predbežné opatrenie, ktorým asanačnú ťažbu obmedzí, v prípade nevyhnutnosti zakáže alebo určí podmienky jej vykonania; predbežné opatrenie stráca účinnosť dňom, keď rozhodnutie vo veci nadobudlo právoplatnosť.
 >
-> (8) Asanačnú ťažbu, ktorou môže vzniknúť holina<sup>57c)</sup> s výmerou viac ako 0,3 ha, možno na území, na ktorom platí tretí stupeň ochrany, vykonať len na základe súhlasného stanoviska organizácie ochrany prírody alebo v rozsahu a za podmienok určených v rozhodnutí podľa odseku 6. Organizácia ochrany prírody vydá súhlasné stanovisko k asanačnej ťažbe, ak jej vykonanie nie je v rozpore s predmetom ochrany dotknutého chráneného územia alebo jeho ochranného pásma, najneskôr do 10 dní od oznámenia asanačnej ťažby,<sup>56b)</sup> inak predloží orgánu ochrany prírody podnet na začatie konania o obmedzení alebo zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania podľa odseku 7.
+> (8) Asanačnú ťažbu, ktorou môže vzniknúť holina57c) s výmerou viac ako 0,3 ha, možno na území, na ktorom platí tretí stupeň ochrany, vykonať len na základe súhlasného stanoviska organizácie ochrany prírody alebo v rozsahu a za podmienok určených v rozhodnutí podľa odseku 6. Organizácia ochrany prírody vydá súhlasné stanovisko k asanačnej ťažbe, ak jej vykonanie nie je v rozpore s predmetom ochrany dotknutého chráneného územia alebo jeho ochranného pásma, najneskôr do 10 dní od oznámenia asanačnej ťažby,56b) inak predloží orgánu ochrany prírody podnet na začatie konania o obmedzení alebo zákaze vykonania asanačnej ťažby alebo určení podmienok jej vykonania podľa odseku 7.
 
-Ustanovenie § 14 upravuje tretí stupeň ochrany, ktorý predstavuje výrazné sprísnenie oproti druhému stupňu a typicky sa uplatňuje na najhodnotnejších maloplošných chránených územiach a v zónach národných parkov s vyššou mierou prirodzenosti. Odsek 1 rozširuje okruh absolútnych zákazov na dvanásť kategórií — okrem už známeho zákazu vjazdu motorovým vozidlom (rozšíreného aj na záprahové vozidlá, písmeno a)) pribúda zákaz vjazdu na bicykli a obdobných dopravných prostriedkoch mimo vyznačenej cyklotrasy (písmeno b)), zákaz pohybu mimo vyznačeného chodníka (písmeno c)) — kľúčové obmedzenie zásadne redukujúce voľný pohyb verejnosti v území, ďalej zákaz táborenia, zakladania ohňa a väčšiny športových aktivít vo voľnej prírode (písmeno d)), zákaz verejných podujatí (písmeno e)), zákaz svetelných a hlukových efektov (písmeno f)), zákaz vysádzania nepôvodných druhov a zberu rastlín (písmená g) a h)), zákaz spoločných poľovačiek a banskej činnosti (písmená i) a j)), zákaz rozorávania trávnych porastov (písmeno k)) a napokon všeobecný zákaz akéhokoľvek iného spôsobu lesného hospodárenia než prírode blízkeho hospodárenia (písmeno l)) — posledné ustanovenie je systémovo najvýznamnejšie, keďže fakticky vylučuje bežné produkčné lesné hospodárenie (napríklad holorubný spôsob) na území tretieho stupňa ochrany a vyžaduje prechod na šetrnejšie pestovné postupy. Odsek 2 dopĺňa deväť kategórií činností podmienených súhlasom vrátane letu lietadlom alebo klzákom pod stanovenú výšku (písmeno d)) a terénnych úprav nevyžadujúcich stavebné povolenie (písmeno h)). Odsek 3 obsahuje výnimky zo zákazu pohybu mimo chodníka analogické k výnimkám z § 13 ods. 3, rozšírené o výkon poľovníctva a rybárstva. Odseky 6 až 8 podrobne rozvíjajúce úpravu asanačnej ťažby z § 13 dopĺňajú prísnejší nástroj — pri holine s výmerou nad 0,3 ha je na vykonanie asanačnej ťažby potrebné súhlasné stanovisko organizácie ochrany prírody vydávané v desaťdňovej lehote, pričom pri nesúhlase alebo márnom uplynutí lehoty organizácia dáva podnet orgánu ochrany prírody na začatie správneho konania — ide o dvojstupňový mechanizmus kombinujúci rýchlu odbornú reakciu (organizácia) s autoritatívnym rozhodovaním (orgán ochrany prírody) pri väčších kalamitných zásahoch.
+Ustanovenie § 14 upravuje tretí stupeň ochrany, ktorý predstavuje výrazné sprísnenie oproti druhému stupňu a typicky sa uplatňuje na najhodnotnejších maloplošných chránených územiach a v zónach národných parkov s vyššou mierou prirodzenosti. Odsek 1 rozširuje okruh absolútnych zákazov na dvanásť kategórií — okrem už známeho zákazu vjazdu motorovým vozidlom (rozšíreného aj na záprahové vozidlá, písmeno a)) pribúda zákaz vjazdu na bicykli a obdobných dopravných prostriedkoch mimo vyznačenej cyklotrasy (písmeno b)), zákaz pohybu mimo vyznačeného chodníka (písmeno c)) — kľúčové obmedzenie zásadne redukujúce voľný pohyb verejnosti v území, ďalej zákaz táborenia, zakladania ohňa a väčšiny športových aktivít vo voľnej prírode (písmeno d)), zákaz verejných podujatí (písmeno e)), zákaz svetelných a hlukových efektov (písmeno f)), zákaz vysádzania nepôvodných druhov a zberu húb a rastlín (písmená g) a h)), zákaz spoločných poľovačiek a banskej činnosti (písmená i) a j)), zákaz rozorávania trávnych porastov (písmeno k)) a napokon všeobecný zákaz akéhokoľvek iného spôsobu lesného hospodárenia než prírode blízkeho hospodárenia (písmeno l)) — posledné ustanovenie je systémovo najvýznamnejšie, keďže fakticky vylučuje bežné produkčné lesné hospodárenie (napríklad holorubný spôsob) na území tretieho stupňa ochrany.
+
+Zákonom č. 270/2026 Z. z. sa s účinnosťou od 10. 11. 2026 zmenili dve písmená odseku 1. Zákaz organizovania verejných podujatí (písmeno e)) sa už nevzťahuje na podujatia v uzavretých stavbách v zastavanom území obce; mimo nich platí naďalej. Zákaz zberu (písmeno h)) sa výslovne rozšíril aj na huby, pričom sa nevzťahuje na vlastníkov, správcov a nájomcov dotknutých pozemkov — rovnakú výnimku obsahuje aj druhá veta odseku 5. Návštevník tak v území s tretím stupňom ochrany nesmie zbierať huby, lesné plody ani iné rastliny, kým vlastník pozemku tak robiť môže. Keďže štvrtý a piaty stupeň ochrany preberajú zákazy odseku 1 odkazom [§ 15 ods. 1 písm. a), § 16 ods. 1 písm. a)], zmena sa premieta aj do nich.
+
+Odsek 2 obsahuje desať kategórií činností podmienených súhlasom vrátane letu lietadlom alebo lietajúcim športovým zariadením vo výške menšej ako 300 m nad najvyššou prekážkou v okruhu 600 m (písmeno d)) a terénnych úprav, na ktoré sa nevyžaduje rozhodnutie o stavebnom zámere (písmeno h)). Novela doplnila písmeno j): súhlas sa vyžaduje na pasenie, napájanie, preháňanie alebo nocovanie hospodárskych zvierat na voľných ležoviskách, ako aj na ich ustajnenie mimo stavieb alebo zariadení pri veľkosti stáda nad 30 dobytčích jednotiek. Táto súhlasová povinnosť sa doteraz uplatňovala už v druhom stupni ochrany [§ 13 ods. 2 písm. e) v predchádzajúcom znení]; jej presunom sa pastva v území s druhým stupňom ochrany uvoľňuje a súhlas sa vyžaduje až od tretieho stupňa vyššie. O súhlase podľa písmena j) rozhoduje okresný úrad [§ 68 písm. c)].
+
+Odsek 3 obsahuje výnimky zo zákazu pohybu mimo chodníka analogické k výnimkám z § 13 ods. 3, rozšírené o výkon práva poľovníctva a rybárskeho práva. Odseky 6 až 8 rozvíjajú úpravu asanačnej ťažby z § 13 — orgán ochrany prírody môže asanačnú ťažbu obmedziť, v prípade nevyhnutnosti zakázať alebo určiť podmienky jej vykonania a pri holine s výmerou nad 0,3 ha je na jej vykonanie potrebné súhlasné stanovisko organizácie ochrany prírody vydávané do 10 dní od oznámenia; ak ho organizácia nevydá, predloží orgánu ochrany prírody podnet na začatie konania — ide o dvojstupňový mechanizmus kombinujúci rýchlu odbornú reakciu (organizácia) s autoritatívnym rozhodovaním (orgán ochrany prírody) pri väčších kalamitných zásahoch.
 
 ### § 15
 
-> Štvrtý stupeň ochrany
+> **Štvrtý stupeň ochrany**
 >
 > (1) Na území, na ktorom platí štvrtý stupeň ochrany, je zakázané
 >
 > a) vykonávať činnosti uvedené v § 14 ods. 1; § 13 ods. 3 a § 14 ods. 3 a 5 platia rovnako,
 >
-> b) zriadiť poľovnícke zariadenie<sup>58b)</sup> alebo rybochovné zariadenie,<sup>58c)</sup>
+> b) zriadiť poľovnícke zariadenie58b) alebo rybochovné zariadenie,58c)
 >
 > c) umiestniť informačné, reklamné alebo propagačné zariadenie, ako aj akýkoľvek iný reklamný alebo propagačný pútač, alebo tabuľu,
 >
 > d) aplikovať chemické látky a hnojivá,
 >
-> e) rúbať dreviny okrem inváznych nepôvodných druhov drevín uvedených v zoznamoch podľa osobitných predpisov,<sup>58a)</sup>
+> e) rúbať dreviny okrem inváznych nepôvodných druhov drevín uvedených v zoznamoch podľa osobitných predpisov,58a)
 >
 > f) zbierať nerasty alebo skameneliny,
 >
@@ -524,25 +538,27 @@ Ustanovenie § 14 upravuje tretí stupeň ochrany, ktorý predstavuje výrazné 
 >
 > j) umiestniť zariadenie na vodnom toku alebo inej vodnej ploche neslúžiacej plavbe alebo správe vodného toku alebo vodného diela,
 >
-> k) voľne pustiť psa okrem psa používaného na plnenie úloh podľa osobitných predpisov<sup>59)</sup> (služobný pes) a poľovného psa,
+> k) voľne pustiť psa okrem psa používaného na plnenie úloh podľa osobitných predpisov59) (služobný pes) a poľovného psa,
 >
 > l) prikrmovať alebo vnadiť zver.
 >
 > (2) Na území, na ktorom platí štvrtý stupeň ochrany, sa vyžaduje súhlas orgánu ochrany prírody na
 >
-> a) vykonávanie činností uvedených v § 13 ods. 2 písm. a), c), i), j), l), o) a p) a § 14 ods. 2 písm. d), e) a h),
+> a) vykonávanie činností uvedených v § 13 ods. 2 písm. a), c), i), j), l), o) a p) a § 14 ods. 2 písm. d), e), h) a j),
 >
-> b) pasenie, napájanie, preháňanie a nocovanie hospodárskych zvierat na voľných ležoviskách, ako aj ich ustajnenie mimo stavieb alebo zariadení pri veľkosti stáda nad tridsať dobytčích jednotiek,
+> b) umiestnenie stavby,
 >
-> c) umiestnenie stavby,
->
-> d) chytanie, usmrtenie alebo lov živočíchov v mokradiach.
+> c) chytanie, usmrtenie alebo lov živočíchov v mokradiach okrem výkonu rybárskeho práva.
 >
 > (3) Zákaz podľa odseku 1 písm. h) neplatí a súhlas podľa odseku 2 písm. b) sa nevyžaduje na miestach, ktoré okresný úrad v sídle kraja vyhradí uverejnením zoznamu týchto miest na svojej úradnej tabuli, webovom sídle a na úradnej tabuli dotknutej obce.
 >
 > (4) Na vykonanie asanačnej ťažby na území, na ktorom platí štvrtý stupeň ochrany, sa vzťahujú ustanovenia § 14 ods. 6 až 8 rovnako.
 
-Ustanovenie § 15 upravuje štvrtý stupeň ochrany, ktorý sa vzťahuje na územia s najvyššou mierou prirodzenosti a minimálnym antropickým zásahom, typicky jadrové zóny národných parkov a prísne prírodné rezervácie. Odsek 1 písmeno a) legislatívne-technickým odkazom preberá celý katalóg zákazov z tretieho stupňa ochrany (§ 14 ods. 1) a rozširuje ho o ďalšie desiate kategórie — zákaz zriaďovania poľovníckych a rybochovných zariadení, reklamných zariadení, aplikácie chemických látok a hnojív bez akéhokoľvek plošného alebo iného obmedzenia (na rozdiel od druhého stupňa, kde bol zákaz viazaný na plochu nad 2 ha, tu platí bezvýnimočne), zákaz rúbania drevín okrem inváznych nepôvodných druhov, zákaz zberu nerastov a skamenelín, zákaz oplocovania, umiestňovania stavieb na ochranu hospodárskych zvierat, geologických prác, vodných zariadení, voľného pustenia psa (s výnimkou služobných a poľovných psov) a napokon zákaz prikrmovania a vnadenia zveri. Táto štruktúra dokumentuje princíp kumulatívneho sprísňovania — každý vyšší stupeň v plnom rozsahu preberá zákazy nižšieho stupňa a dopĺňa vlastné, špecifické pre danú úroveň ochrany. Odsek 2 obsahuje užší katalóg súhlasových povinností v porovnaní s nižšími stupňami — časť činností, ktoré boli na nižších stupňoch len podmienené súhlasom, sú tu už absolútne zakázané (napríklad aplikácia chemických látok, rúbanie drevín), zatiaľ čo súhlas zostáva vyžadovaný najmä pri pasení hospodárskych zvierat, umiestnení stavby a manipulácii so živočíchmi v mokradiach. Odsek 4 odkazom na § 14 ods. 6 až 8 rozširuje aj na štvrtý stupeň ochrany osobitný procesný režim asanačnej ťažby vrátane povinnosti súhlasného stanoviska organizácie ochrany prírody pri holinách nad 0,3 ha.
+Ustanovenie § 15 upravuje štvrtý stupeň ochrany, ktorý sa vzťahuje na územia s najvyššou mierou prirodzenosti a minimálnym antropickým zásahom, typicky jadrové zóny národných parkov a prísne prírodné rezervácie. Odsek 1 písmeno a) legislatívno-technickým odkazom preberá celý katalóg zákazov z tretieho stupňa ochrany (§ 14 ods. 1) vrátane výnimiek podľa § 13 ods. 3 a § 14 ods. 3 a 5 a rozširuje ho o ďalších jedenásť kategórií (písmená b) až l)) — zákaz zriaďovania poľovníckych a rybochovných zariadení, reklamných zariadení, aplikácie chemických látok a hnojív bez akéhokoľvek plošného obmedzenia (na rozdiel od druhého stupňa, kde bola súhlasová povinnosť viazaná na plochu nad 2 ha, tu platí bezvýnimočný zákaz), zákaz rúbania drevín okrem inváznych nepôvodných druhov, zákaz zberu nerastov a skamenelín, zákaz oplocovania, umiestňovania košiarov a stavieb na ochranu hospodárskych zvierat, geologických prác, vodných zariadení, voľného pustenia psa (s výnimkou služobných a poľovných psov) a napokon zákaz prikrmovania a vnadenia zveri. Táto štruktúra dokumentuje princíp kumulatívneho sprísňovania — každý vyšší stupeň preberá zákazy nižšieho stupňa a dopĺňa vlastné. Prostredníctvom odkazu na § 14 ods. 1 sa od 10. 11. 2026 aj tu uplatňuje zákaz zberu húb a rastlín s výnimkou vlastníkov, správcov a nájomcov dotknutých pozemkov a zúžený zákaz verejných podujatí.
+
+Odsek 2 obsahuje užší katalóg súhlasových povinností — časť činností, ktoré boli na nižších stupňoch len podmienené súhlasom, je tu už absolútne zakázaná (napríklad aplikácia chemických látok, rúbanie drevín). Zákonom č. 270/2026 Z. z. sa s účinnosťou od 10. 11. 2026 odsek 2 zjednodušil. Samostatné písmeno o pasení, napájaní, preháňaní a nocovaní hospodárskych zvierat a ich ustajnení pri stáde nad 30 dobytčích jednotiek sa vypustilo a súhlas na túto činnosť sa teraz vyžaduje prostredníctvom odkazu v písmene a) na § 14 ods. 2 písm. j), ktorý ju upravuje rovnako. Písmeno a) tak odkazuje na § 13 ods. 2 písm. a), c), i), j), l), o) a p) a na § 14 ods. 2 písm. d), e), h) a j). Ako samostatné súhlasové povinnosti zostali umiestnenie stavby (písmeno b)) a chytanie, usmrtenie alebo lov živočíchov v mokradiach (písmeno c)); pri poslednom z nich novela výslovne vyňala výkon rybárskeho práva, ktorý už súhlas orgánu ochrany prírody nevyžaduje. O súhlase podľa písmen b) a c) rozhoduje okresný úrad v sídle kraja [§ 67 písm. e)].
+
+Odsek 3 umožňuje okresnému úradu v sídle kraja vyhradiť miesta, na ktorých neplatí zákaz umiestnenia košiara a zariadení na ochranu hospodárskych zvierat [odsek 1 písm. h)] a nevyžaduje sa súhlas na umiestnenie stavby [odsek 2 písm. b)]. Odsek 4 odkazom na § 14 ods. 6 až 8 rozširuje aj na štvrtý stupeň ochrany osobitný procesný režim asanačnej ťažby vrátane povinnosti súhlasného stanoviska organizácie ochrany prírody pri holinách nad 0,3 ha.
 
 ### § 16
 
