@@ -430,6 +430,10 @@ Ustanovenie § 95 zavádza inštitút spoločenskej hodnoty ako osobitnú, záko
 
 Odsek 3 taxatívne vymenúva okruhy praktického uplatnenia spoločenskej hodnoty, ktoré prepájajú tento inštitút s ostatnými časťami zákona — posudzovanie závažnosti protiprávneho nakladania s chránenými prírodninami a vyčíslenie vzniknutej ujmy, prospechu, hodnoty veci a rozsahu činu [písm. a)], čo má osobitný význam pri určovaní výšky pokút za iné správne delikty a priestupky podľa § 90 a § 92, ako aj pri posudzovaní trestnoprávnej zodpovednosti; vypracúvanie znaleckých posudkov [písm. b)], ktoré slúžia ako dôkazný prostriedok v sankčných aj iných konaniach; určovanie nálezného za nález chráneného nerastu alebo chránenej skameneliny podľa § 38 ods. 8 [písm. c)]; a napokon rozhodovanie o náhradnej výsadbe a o výške finančnej náhrady za vyrúbané dreviny podľa § 48 [písm. d)], kde spoločenská hodnota konkrétneho stromu alebo porastu priamo určuje rozsah kompenzačnej povinnosti žiadateľa o výrub. Odsek 4 napokon zveruje konkrétne, číselne vyjadrené stanovenie spoločenskej hodnoty jednotlivých druhov, drevín a typov biotopov vykonávaciemu predpisu vydávanému ministerstvom — ide o typický príklad technicky a odborne náročnej matérie, ktorú zákon zámerne ponecháva na podzákonnú úpravu ľahšie aktualizovateľnú v nadväznosti na vývoj poznatkov o vzácnosti a ohrozenosti jednotlivých druhov a biotopov.
 
+**Dokazovanie spoločenskej hodnoty drevín.** V trestnej veci výrubu krajský súd prijal vyčíslenie Štátnej ochrany prírody SR vo výške 343 344,78 eura. Z príloh vedel preveriť spôsob výpočtu a jeho matematickú správnosť potvrdil spracovateľ posudku. Všeobecné pochybnosti o výbere indexu pri rozdielnych stanoviskách znalcov súd nepovažoval za preukázanie chyby. Túto sumu štátu ako náhradu škody nepriznal.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 28. 6. 2018, [2To/3/2018](https://obcan.justice.sk/content/public/item/2ccf1315-48fa-48c4-87d1-d27b3a42b6e5), ECLI:SK:KSBA:2018:1612010223.1.*
+
 ### § 96
 
 Zhabanie jedincov chránených druhov
