@@ -146,6 +146,10 @@ Systém výnimiek zo zákazov je rozvetvený. Zákaz obchodných a chovateľský
 
 Odsek 6 zakotvuje oznamovaciu povinnosť pri náleze hendikepovaného alebo uhynutého chráneného živočícha, ako aj pri náhodnom (teda nie úmyselnom) odchyte, zranení alebo usmrtení chráneného živočícha, ktorá smeruje voči organizácii ochrany prírody; tá následne v prípade potreby určí ďalšie nakladanie s takým jedincom, najmä ak vyžaduje starostlivosť. Osoba, ktorá sa o nájdeného hendikepovaného živočícha stará v súlade s určením organizácie ochrany prírody, má nárok na náhradu vynaložených výdavkov — ide o kompenzačný mechanizmus, ktorý motivuje k dobrovoľnej starostlivosti bez toho, aby zaťažoval jednotlivca finančnými nákladmi. Držiteľ chráneného živočícha vybraného druhu chovaného v ľudskej opatere je pri jeho úhyne povinný preukázať príčinu úhynu veterinárnym potvrdením (odsek 7) — táto povinnosť slúži kontrole, či nedošlo k nelegálnemu usmrteniu alebo zanedbaniu starostlivosti zastretému fingovaným prirodzeným úhynom. Na nález chráneného živočícha v súvislosti so stavebnou činnosťou sa opäť odkazuje na osobitné predpisy (odsek 8), analogicky k § 34 ods. 3. Podrobnosti druhovej ochrany chránených živočíchov vrátane zoznamu vybraných druhov, ktorých úhyn sa preukazuje podľa odseku 7, ustanoví vykonávacia vyhláška ministerstva (odsek 9).
 
+**Chránený živočích ako poľovná zver v roku 2007.** Podľa výkladu vtedajšieho odseku 7 tretej vety mal o ďalšom nakladaní s usmrtenými medveďmi rozhodnúť užívateľ poľovného revíru, ktorého zastupoval poľovný hospodár. Strelec hospodára krátko po odstrele upovedomil. Súd pri posudzovaní pytliactva odmietol pripísať strelcovi nečinnosť užívateľa. Tento záver sa týka určenia ďalšieho postupu a sám osebe nerieši splnenie každej oznamovacej povinnosti.
+
+*NS SR, uznesenie zo dňa 30. 10. 2012, [5 Tdo 63/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25135).*
+
 ### § 36
 
 Zakázané metódy a prostriedky odchytu a usmrcovania chráneného živočícha

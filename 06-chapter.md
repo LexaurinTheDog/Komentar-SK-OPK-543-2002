@@ -138,6 +138,10 @@ Procesná časť ustanovenia (odseky 11 až 16) upravuje tri typy písomných v�
 
 Sankčným nástrojom slúžiacim na vynútenie súčinnosti pri výkone dozoru je poriadková pokuta podľa odseku 17, ktorú možno uložiť za marenie alebo sťaženie výkonu štátneho dozoru alebo za porušenie povinností podľa odseku 4, v rozpätí od 50 do 750 eur pri fyzických osobách a od 100 do 5 000 eur pri právnických osobách, opakovane, s príjmom plynúcim do Environmentálneho fondu — ide o procesnú (poriadkovú), nie skutkovú sankciu, ktorá je odlišná od pokút za priestupky a iné správne delikty podľa § 90 až § 93. Odsek 18 umožňuje predviesť predvolanú osobu prostredníctvom Policajného zboru, ak sa nedostaví na opakované predvolanie, odsek 19 odkazuje na všeobecné predpisy o doručovaní v správnom konaní a odsek 20 na osobitný predpis upravujúci predpojatosť, čím sa zabezpečuje, že aj na výkon štátneho dozoru sa primerane vzťahujú záruky nestrannosti známe zo správneho konania.
 
+**Zachovanie stôp výrubu počas štátneho dozoru.** Podľa listín opísaných v rozsudku okresný úrad do zabezpečenia dôkazov zakázal odpratať drevnú hmotu a odstrániť pne. Po zdokumentovaní výrubu oznámil zrušenie zákazu podľa vtedajšieho odseku 2 písm. l). Súd použil protokol a záznamy o meraní na overenie výpovedí o rozsahu zásahu.
+
+*Okresný súd Martin, rozsudok zo dňa 5. 10. 2016, [2T/21/2015](https://obcan.justice.sk/content/public/item/11f0377e-8c70-41a5-953c-9ce3580f0b8b), ECLI:SK:OSMT:2016:5715010189.5.*
+
 ### § 71a
 
 Pôsobnosť a členenie stráže prírody
